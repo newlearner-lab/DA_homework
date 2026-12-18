@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+data/
+SaliMali/runs/
+*.csv
+*.npy
+*.npz
+paper/qa/
+paper/figs/
+paper/*.log
+paper/*.aux
+paper/*.out
+paper/*.pdf
+
+paper/*.tex
+paper/*.sty
